@@ -18,11 +18,11 @@
 ## Today's pick
 
 <!-- today:start -->
-### 2026-12-01: [EOG](picks/2026-12-01.md) · EOG Resources, Inc.
+### 2026-12-02: [PSX](picks/2026-12-02.md) · Phillips 66
 
-> EOG: Low-beta shale producer with a beat, a dividend hike and a cheap multiple
+> Phillips 66: cheap refiner with a pullback and a post-upgrade re-rating setup, but capex is the swing factor
 
-Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-01.md)
+Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-02.md)
 <!-- today:end -->
 
 ## Track record
@@ -30,18 +30,19 @@ Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026
 Every pick is logged with its entry price and scored against the S&P 500 (SPY) over the same window. Every run re-prices all past picks at the latest close, here and in each pick's own file. Nothing gets deleted, so the misses stay on the record too.
 
 <!-- track-record:start -->
-**7 picks** · Hit rate **43%** · Beat S&P 500 **29%** · Avg return **-2.05%** · Avg alpha **-2.09%**
+**8 picks** · Hit rate **50%** · Beat S&P 500 **25%** · Avg return **-1.83%** · Avg alpha **-2.69%**
 
-| Picked | Ticker | Conviction | Entry price | Price on 2026-11-30 | Change since pick | S&P 500 same period | vs S&P 500 |
+| Picked | Ticker | Conviction | Entry price | Price on 2026-12-01 | Change since pick | S&P 500 same period | vs S&P 500 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-01 | [EOG](picks/2026-12-01.md) | medium | $151.52 | $151.52 | 0.00% | -0.00% | 0.00% |
-| 2026-11-27 | [COP](picks/2026-11-27.md) | medium | $136.80 | $138.48 | 🟢 +1.23% | +0.63% | 🟢 +0.60% |
-| 2026-11-26 | [V](picks/2026-11-26.md) | medium | $424.39 | $428.75 | 🟢 +1.03% | +2.26% | 🔴 -1.24% |
-| 2026-11-25 | [LLY](picks/2026-11-25.md) | medium | $1,392.22 | $1,394.32 | 🟢 +0.15% | +2.26% | 🔴 -2.11% |
-| 2026-11-24 | [ABBV](picks/2026-11-24.md) | medium | $300.28 | $291.10 | 🔴 -3.06% | +1.97% | 🔴 -5.02% |
-| 2026-11-23 | [TXN](picks/2026-11-23.md) | medium | $291.19 | $284.44 | 🔴 -2.32% | +1.47% | 🔴 -3.79% |
-| 2026-10-19 | [EOG](picks/2026-10-19.md) | low | $157.82 | $151.52 | 🔴 -3.99% | -4.50% | 🟢 +0.51% |
-| 2026-10-16 | [MSFT](picks/2026-10-16.md) | medium | $526.26 | $487.20 | 🔴 -7.42% | -3.88% | 🔴 -3.54% |
+| 2026-12-02 | [PSX](picks/2026-12-02.md) | medium | $250.83 | $250.83 | 0.00% | -0.00% | 0.00% |
+| 2026-12-01 | [EOG](picks/2026-12-01.md) | medium | $151.52 | $152.65 | 🟢 +0.75% | +0.84% | 🔴 -0.09% |
+| 2026-11-27 | [COP](picks/2026-11-27.md) | medium | $136.80 | $140.00 | 🟢 +2.34% | +1.47% | 🟢 +0.87% |
+| 2026-11-26 | [V](picks/2026-11-26.md) | medium | $424.39 | $424.97 | 🟢 +0.14% | +3.12% | 🔴 -2.98% |
+| 2026-11-25 | [LLY](picks/2026-11-25.md) | medium | $1,392.22 | $1,376.94 | 🔴 -1.10% | +3.12% | 🔴 -4.22% |
+| 2026-11-24 | [ABBV](picks/2026-11-24.md) | medium | $300.28 | $284.83 | 🔴 -5.15% | +2.82% | 🔴 -7.97% |
+| 2026-11-23 | [TXN](picks/2026-11-23.md) | medium | $291.19 | $295.00 | 🟢 +1.31% | +2.32% | 🔴 -1.01% |
+| 2026-10-19 | [EOG](picks/2026-10-19.md) | low | $157.82 | $152.65 | 🔴 -3.28% | -3.71% | 🟢 +0.43% |
+| 2026-10-16 | [MSFT](picks/2026-10-16.md) | medium | $526.26 | $475.46 | 🔴 -9.65% | -3.08% | 🔴 -6.58% |
 <!-- track-record:end -->
 
 Full history: [`picks/`](picks/)
