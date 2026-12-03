@@ -79,5 +79,14 @@
     "entry_price": 250.83,
     "benchmark_entry_price": 739.05,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-03",
+    "ticker": "KO",
+    "company": "Coca-Cola Company (The)",
+    "conviction": "low",
+    "entry_price": 94.905,
+    "benchmark_entry_price": 736.5599,
+    "model": "claude-haiku-5-5"
   }
 ]
