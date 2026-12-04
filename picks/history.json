@@ -88,5 +88,14 @@
     "entry_price": 94.905,
     "benchmark_entry_price": 736.5599,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-04",
+    "ticker": "UNP",
+    "company": "Union Pacific Corporation",
+    "conviction": "low",
+    "entry_price": 302.24,
+    "benchmark_entry_price": 728.08,
+    "model": "claude-haiku-5-5"
   }
 ]

@@ -18,11 +18,11 @@
 ## Today's pick
 
 <!-- today:start -->
-### 2026-12-03: [KO](picks/2026-12-03.md) · Coca-Cola Company (The)
+### 2026-12-04: [UNP](picks/2026-12-04.md) · Union Pacific Corporation
 
-> KO: a low-volatility staple near highs, but with limited room to the consensus target
+> Union Pacific: a steadier industrial with merger optionality, 2% below its 52-week high
 
-Conviction: 🟡 Low · Horizon: 1-3 months · [Full write-up →](picks/2026-12-03.md)
+Conviction: 🟡 Low · Horizon: 1-3 months · [Full write-up →](picks/2026-12-04.md)
 <!-- today:end -->
 
 ## Track record
@@ -30,20 +30,22 @@ Conviction: 🟡 Low · Horizon: 1-3 months · [Full write-up →](picks/2026-12
 Every pick is logged with its entry price and scored against the S&P 500 (SPY) over the same window. Every run re-prices all past picks at the latest close, here and in each pick's own file. Nothing gets deleted, so the misses stay on the record too.
 
 <!-- track-record:start -->
-**9 picks** · Hit rate **67%** · Beat S&P 500 **22%** · Avg return **-1.83%** · Avg alpha **-2.26%**
+**10 picks** · Hit rate **50%** · Beat S&P 500 **50%** · Avg return **-2.17%** · Avg alpha **-1.40%**
 
-| Picked | Ticker | Conviction | Entry price | Price on 2026-12-03 | Change since pick | S&P 500 same period | vs S&P 500 |
+| Picked | Ticker | Conviction | Entry price | Price on 2026-12-04 | Change since pick | S&P 500 same period | vs S&P 500 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-03 | [KO](picks/2026-12-03.md) | low | $94.91 | $94.90 | 0.00% | -0.00% | 0.00% |
-| 2026-12-02 | [PSX](picks/2026-12-02.md) | medium | $250.83 | $252.48 | 🟢 +0.66% | -0.34% | 🟢 +0.99% |
-| 2026-12-01 | [EOG](picks/2026-12-01.md) | medium | $151.52 | $151.73 | 🟢 +0.14% | +0.50% | 🔴 -0.36% |
-| 2026-11-27 | [COP](picks/2026-11-27.md) | medium | $136.80 | $138.08 | 🟢 +0.94% | +1.13% | 🔴 -0.20% |
-| 2026-11-26 | [V](picks/2026-11-26.md) | medium | $424.39 | $429.21 | 🟢 +1.14% | +2.77% | 🔴 -1.64% |
-| 2026-11-25 | [LLY](picks/2026-11-25.md) | medium | $1,392.22 | $1,393.12 | 🟢 +0.06% | +2.77% | 🔴 -2.71% |
-| 2026-11-24 | [ABBV](picks/2026-11-24.md) | medium | $300.28 | $286.33 | 🔴 -4.65% | +2.47% | 🔴 -7.12% |
-| 2026-11-23 | [TXN](picks/2026-11-23.md) | medium | $291.19 | $291.68 | 🟢 +0.17% | +1.98% | 🔴 -1.81% |
-| 2026-10-19 | [EOG](picks/2026-10-19.md) | low | $157.82 | $151.73 | 🔴 -3.86% | -4.03% | 🟢 +0.17% |
-| 2026-10-16 | [MSFT](picks/2026-10-16.md) | medium | $526.26 | $467.90 | 🔴 -11.09% | -3.40% | 🔴 -7.69% |
+| 2026-12-04 | [UNP](picks/2026-12-04.md) | low | $302.24 | $302.24 | 0.00% | +0.00% | 0.00% |
+| 2026-12-03 | [KO](picks/2026-12-03.md) | low | $94.91 | $95.72 | 🟢 +0.86% | -1.15% | 🟢 +2.01% |
+| 2026-12-02 | [PSX](picks/2026-12-02.md) | medium | $250.83 | $251.83 | 🟢 +0.40% | -1.48% | 🟢 +1.88% |
+| 2026-12-01 | [EOG](picks/2026-12-01.md) | medium | $151.52 | $149.91 | 🔴 -1.06% | -0.66% | 🔴 -0.40% |
+| 2026-11-27 | [COP](picks/2026-11-27.md) | medium | $136.80 | $137.33 | 🟢 +0.39% | -0.03% | 🟢 +0.42% |
+| 2026-11-26 | [V](picks/2026-11-26.md) | medium | $424.39 | $430.97 | 🟢 +1.55% | +1.59% | 🔴 -0.04% |
+| 2026-11-25 | [LLY](picks/2026-11-25.md) | medium | $1,392.22 | $1,424.07 | 🟢 +2.29% | +1.59% | 🟢 +0.70% |
+| 2026-11-24 | [ABBV](picks/2026-11-24.md) | medium | $300.28 | $289.55 | 🔴 -3.57% | +1.29% | 🔴 -4.87% |
+| 2026-11-23 | [TXN](picks/2026-11-23.md) | medium | $291.19 | $282.19 | 🔴 -3.09% | +0.80% | 🔴 -3.89% |
+| 2026-10-19 | [EOG](picks/2026-10-19.md) | low | $157.82 | $149.91 | 🔴 -5.01% | -5.13% | 🟢 +0.12% |
+
+_Showing the latest 10. Every pick file in `picks/` carries its own up-to-date performance._
 <!-- track-record:end -->
 
 Full history: [`picks/`](picks/)
