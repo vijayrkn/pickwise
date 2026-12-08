@@ -97,5 +97,14 @@
     "entry_price": 302.24,
     "benchmark_entry_price": 728.08,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "AMGN",
+    "company": "Amgen Inc.",
+    "conviction": "medium",
+    "entry_price": 481.26,
+    "benchmark_entry_price": 721.14,
+    "model": "claude-haiku-5-5"
   }
 ]
