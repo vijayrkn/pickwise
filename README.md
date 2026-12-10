@@ -18,11 +18,11 @@
 ## Today's pick
 
 <!-- today:start -->
-### 2026-12-08: [LIN](picks/2026-12-08.md) · Linde plc
+### 2026-12-10: [AMGN](picks/2026-12-10.md) · Amgen Inc.
 
-> Linde: steady industrial gas compounder that has not chased the momentum pack
+> Amgen: strong trend and fresh upgrades, but the valuation leaves little margin for error
 
-Conviction: 🟡 Low · Horizon: 1-3 months · [Full write-up →](picks/2026-12-08.md)
+Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-10.md)
 <!-- today:end -->
 
 ## Track record
@@ -30,20 +30,20 @@ Conviction: 🟡 Low · Horizon: 1-3 months · [Full write-up →](picks/2026-12
 Every pick is logged with its entry price and scored against the S&P 500 (SPY) over the same window. Every run re-prices all past picks at the latest close, here and in each pick's own file. Nothing gets deleted, so the misses stay on the record too.
 
 <!-- track-record:start -->
-**11 picks** · Hit rate **27%** · Beat S&P 500 **55%** · Avg return **-1.87%** · Avg alpha **-0.66%**
+**12 picks** · Hit rate **33%** · Beat S&P 500 **50%** · Avg return **-1.80%** · Avg alpha **-0.74%**
 
-| Picked | Ticker | Conviction | Entry price | Price on 2026-12-08 | Change since pick | S&P 500 same period | vs S&P 500 |
+| Picked | Ticker | Conviction | Entry price | Price on 2026-12-09 | Change since pick | S&P 500 same period | vs S&P 500 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-08 | [LIN](picks/2026-12-08.md) | low | $517.40 | $517.40 | 0.00% | -0.00% | 0.00% |
-| 2026-12-04 | [UNP](picks/2026-12-04.md) | low | $302.24 | $294.00 | 🔴 -2.73% | -0.51% | 🔴 -2.22% |
-| 2026-12-03 | [KO](picks/2026-12-03.md) | low | $94.91 | $97.05 | 🟢 +2.26% | -1.66% | 🟢 +3.92% |
-| 2026-12-02 | [PSX](picks/2026-12-02.md) | medium | $250.83 | $247.11 | 🔴 -1.48% | -1.99% | 🟢 +0.50% |
-| 2026-12-01 | [EOG](picks/2026-12-01.md) | medium | $151.52 | $149.72 | 🔴 -1.19% | -1.17% | 🔴 -0.02% |
-| 2026-11-27 | [COP](picks/2026-11-27.md) | medium | $136.80 | $136.75 | 🔴 -0.04% | -0.54% | 🟢 +0.51% |
-| 2026-11-26 | [V](picks/2026-11-26.md) | medium | $424.39 | $437.47 | 🟢 +3.08% | +1.07% | 🟢 +2.01% |
-| 2026-11-25 | [LLY](picks/2026-11-25.md) | medium | $1,392.22 | $1,424.10 | 🟢 +2.29% | +1.07% | 🟢 +1.22% |
-| 2026-11-24 | [ABBV](picks/2026-11-24.md) | medium | $300.28 | $290.91 | 🔴 -3.12% | +0.78% | 🔴 -3.90% |
-| 2026-11-23 | [TXN](picks/2026-11-23.md) | medium | $291.19 | $276.17 | 🔴 -5.16% | +0.29% | 🔴 -5.44% |
+| 2026-12-10 | [AMGN](picks/2026-12-10.md) | medium | $481.92 | $481.92 | 0.00% | +0.00% | 0.00% |
+| 2026-12-08 | [LIN](picks/2026-12-08.md) | low | $517.40 | $519.96 | 🟢 +0.49% | +0.05% | 🟢 +0.44% |
+| 2026-12-04 | [UNP](picks/2026-12-04.md) | low | $302.24 | $293.05 | 🔴 -3.04% | -0.46% | 🔴 -2.58% |
+| 2026-12-03 | [KO](picks/2026-12-03.md) | low | $94.91 | $96.08 | 🟢 +1.24% | -1.60% | 🟢 +2.84% |
+| 2026-12-02 | [PSX](picks/2026-12-02.md) | medium | $250.83 | $249.67 | 🔴 -0.46% | -1.93% | 🟢 +1.47% |
+| 2026-12-01 | [EOG](picks/2026-12-01.md) | medium | $151.52 | $150.11 | 🔴 -0.93% | -1.11% | 🟢 +0.18% |
+| 2026-11-27 | [COP](picks/2026-11-27.md) | medium | $136.80 | $136.12 | 🔴 -0.50% | -0.49% | 🔴 -0.01% |
+| 2026-11-26 | [V](picks/2026-11-26.md) | medium | $424.39 | $439.72 | 🟢 +3.61% | +1.12% | 🟢 +2.49% |
+| 2026-11-25 | [LLY](picks/2026-11-25.md) | medium | $1,392.22 | $1,407.69 | 🟢 +1.11% | +1.12% | 🔴 -0.01% |
+| 2026-11-24 | [ABBV](picks/2026-11-24.md) | medium | $300.28 | $291.54 | 🔴 -2.91% | +0.83% | 🔴 -3.74% |
 
 _Showing the latest 10. Every pick file in `picks/` carries its own up-to-date performance._
 <!-- track-record:end -->
