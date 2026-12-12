@@ -124,5 +124,14 @@
     "entry_price": 173.73,
     "benchmark_entry_price": 703.5,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-12",
+    "ticker": "COST",
+    "company": "Costco Wholesale",
+    "conviction": "low",
+    "entry_price": 1048.88,
+    "benchmark_entry_price": 705.29,
+    "model": "claude-haiku-5-5"
   }
 ]
