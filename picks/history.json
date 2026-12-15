@@ -133,5 +133,14 @@
     "entry_price": 1048.88,
     "benchmark_entry_price": 705.29,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "DIS",
+    "company": "The Walt Disney Company",
+    "conviction": "medium",
+    "entry_price": 132.21,
+    "benchmark_entry_price": 697.43,
+    "model": "claude-haiku-5-5"
   }
 ]

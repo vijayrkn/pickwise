@@ -18,11 +18,11 @@
 ## Today's pick
 
 <!-- today:start -->
-### 2026-12-12: [COST](picks/2026-12-12.md) · Costco Wholesale
+### 2026-12-15: [DIS](picks/2026-12-15.md) · The Walt Disney Company
 
-> Costco: steady trend with a pullback to a more reasonable entry than the screen's momentum leader
+> Disney: strong momentum and cheap forward earnings, but the stock is running hot
 
-Conviction: 🟡 Low · Horizon: 1-3 months · [Full write-up →](picks/2026-12-12.md)
+Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-15.md)
 <!-- today:end -->
 
 ## Track record
@@ -30,20 +30,20 @@ Conviction: 🟡 Low · Horizon: 1-3 months · [Full write-up →](picks/2026-12
 Every pick is logged with its entry price and scored against the S&P 500 (SPY) over the same window. Every run re-prices all past picks at the latest close, here and in each pick's own file. Nothing gets deleted, so the misses stay on the record too.
 
 <!-- track-record:start -->
-**14 picks** · Hit rate **7%** · Beat S&P 500 **36%** · Avg return **-4.75%** · Avg alpha **-1.40%**
+**15 picks** · Hit rate **7%** · Beat S&P 500 **40%** · Avg return **-5.61%** · Avg alpha **-1.40%**
 
-| Picked | Ticker | Conviction | Entry price | Price on 2026-12-11 | Change since pick | S&P 500 same period | vs S&P 500 |
+| Picked | Ticker | Conviction | Entry price | Price on 2026-12-14 | Change since pick | S&P 500 same period | vs S&P 500 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-12 | [COST](picks/2026-12-12.md) | low | $1,048.88 | $1,048.88 | 0.00% | -0.00% | 0.00% |
-| 2026-12-11 | [PG](picks/2026-12-11.md) | low | $173.73 | $173.06 | 🔴 -0.39% | +0.25% | 🔴 -0.64% |
-| 2026-12-10 | [AMGN](picks/2026-12-10.md) | medium | $481.92 | $472.32 | 🔴 -1.99% | -2.69% | 🟢 +0.69% |
-| 2026-12-08 | [LIN](picks/2026-12-08.md) | low | $517.40 | $504.56 | 🔴 -2.48% | -2.63% | 🟢 +0.15% |
-| 2026-12-04 | [UNP](picks/2026-12-04.md) | low | $302.24 | $286.60 | 🔴 -5.17% | -3.13% | 🔴 -2.04% |
-| 2026-12-03 | [KO](picks/2026-12-03.md) | low | $94.91 | $94.18 | 🔴 -0.76% | -4.25% | 🟢 +3.48% |
-| 2026-12-02 | [PSX](picks/2026-12-02.md) | medium | $250.83 | $236.42 | 🔴 -5.74% | -4.57% | 🔴 -1.18% |
-| 2026-12-01 | [EOG](picks/2026-12-01.md) | medium | $151.52 | $140.00 | 🔴 -7.60% | -3.77% | 🔴 -3.83% |
-| 2026-11-27 | [COP](picks/2026-11-27.md) | medium | $136.80 | $128.37 | 🔴 -6.16% | -3.16% | 🔴 -3.00% |
-| 2026-11-26 | [V](picks/2026-11-26.md) | medium | $424.39 | $429.40 | 🟢 +1.18% | -1.59% | 🟢 +2.77% |
+| 2026-12-15 | [DIS](picks/2026-12-15.md) | medium | $132.21 | $132.21 | 0.00% | -0.00% | 0.00% |
+| 2026-12-12 | [COST](picks/2026-12-12.md) | low | $1,048.88 | $1,036.56 | 🔴 -1.17% | -1.11% | 🔴 -0.06% |
+| 2026-12-11 | [PG](picks/2026-12-11.md) | low | $173.73 | $172.72 | 🔴 -0.58% | -0.86% | 🟢 +0.28% |
+| 2026-12-10 | [AMGN](picks/2026-12-10.md) | medium | $481.92 | $474.83 | 🔴 -1.47% | -3.77% | 🟢 +2.30% |
+| 2026-12-08 | [LIN](picks/2026-12-08.md) | low | $517.40 | $500.69 | 🔴 -3.23% | -3.72% | 🟢 +0.49% |
+| 2026-12-04 | [UNP](picks/2026-12-04.md) | low | $302.24 | $284.20 | 🔴 -5.97% | -4.21% | 🔴 -1.76% |
+| 2026-12-03 | [KO](picks/2026-12-03.md) | low | $94.91 | $93.43 | 🔴 -1.55% | -5.31% | 🟢 +3.76% |
+| 2026-12-02 | [PSX](picks/2026-12-02.md) | medium | $250.83 | $234.33 | 🔴 -6.58% | -5.63% | 🔴 -0.95% |
+| 2026-12-01 | [EOG](picks/2026-12-01.md) | medium | $151.52 | $138.49 | 🔴 -8.60% | -4.84% | 🔴 -3.76% |
+| 2026-11-27 | [COP](picks/2026-11-27.md) | medium | $136.80 | $125.27 | 🔴 -8.43% | -4.24% | 🔴 -4.19% |
 
 _Showing the latest 10. Every pick file in `picks/` carries its own up-to-date performance._
 <!-- track-record:end -->
