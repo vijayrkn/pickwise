@@ -18,9 +18,9 @@
 ## Today's pick
 
 <!-- today:start -->
-### 2026-12-16: [MA](picks/2026-12-16.md) · Mastercard Incorporated
+### 2026-12-16: [CSCO](picks/2026-12-16.md) · Cisco Systems, Inc.
 
-> Mastercard: steady compounder with a fresh capital-return boost, near record highs
+> Cisco: AI networking growth at a mid-teens forward multiple, after a sharp rerating
 
 Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-16.md)
 <!-- today:end -->
@@ -30,20 +30,20 @@ Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026
 Every pick is logged with its entry price and scored against the S&P 500 (SPY) over the same window. Every run re-prices all past picks at the latest close, here and in each pick's own file. Nothing gets deleted, so the misses stay on the record too.
 
 <!-- track-record:start -->
-**16 picks** · Hit rate **12%** · Beat S&P 500 **44%** · Avg return **-5.26%** · Avg alpha **-1.31%**
+**16 picks** · Hit rate **0%** · Beat S&P 500 **25%** · Avg return **-6.69%** · Avg alpha **-2.57%**
 
-| Picked | Ticker | Conviction | Entry price | Price on 2026-12-15 | Change since pick | S&P 500 same period | vs S&P 500 |
+| Picked | Ticker | Conviction | Entry price | Price on 2026-12-16 | Change since pick | S&P 500 same period | vs S&P 500 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-16 | [MA](picks/2026-12-16.md) | medium | $656.65 | $656.65 | 0.00% | -0.00% | 0.00% |
-| 2026-12-15 | [DIS](picks/2026-12-15.md) | medium | $132.21 | $132.21 | 0.00% | -0.00% | 0.00% |
-| 2026-12-12 | [COST](picks/2026-12-12.md) | low | $1,048.88 | $1,036.56 | 🔴 -1.17% | -1.11% | 🔴 -0.06% |
-| 2026-12-11 | [PG](picks/2026-12-11.md) | low | $173.73 | $172.72 | 🔴 -0.58% | -0.86% | 🟢 +0.28% |
-| 2026-12-10 | [AMGN](picks/2026-12-10.md) | medium | $481.92 | $474.83 | 🔴 -1.47% | -3.77% | 🟢 +2.30% |
-| 2026-12-08 | [LIN](picks/2026-12-08.md) | low | $517.40 | $500.69 | 🔴 -3.23% | -3.72% | 🟢 +0.49% |
-| 2026-12-04 | [UNP](picks/2026-12-04.md) | low | $302.24 | $284.20 | 🔴 -5.97% | -4.21% | 🔴 -1.76% |
-| 2026-12-03 | [KO](picks/2026-12-03.md) | low | $94.91 | $93.43 | 🔴 -1.55% | -5.31% | 🟢 +3.76% |
-| 2026-12-02 | [PSX](picks/2026-12-02.md) | medium | $250.83 | $234.33 | 🔴 -6.58% | -5.63% | 🔴 -0.95% |
-| 2026-12-01 | [EOG](picks/2026-12-01.md) | medium | $151.52 | $138.49 | 🔴 -8.60% | -4.84% | 🔴 -3.76% |
+| 2026-12-16 | [CSCO](picks/2026-12-16.md) | medium | $120.15 | $120.15 | 0.00% | +0.00% | 0.00% |
+| 2026-12-15 | [DIS](picks/2026-12-15.md) | medium | $132.21 | $126.24 | 🔴 -4.52% | -0.18% | 🔴 -4.33% |
+| 2026-12-12 | [COST](picks/2026-12-12.md) | low | $1,048.88 | $1,013.51 | 🔴 -3.37% | -1.30% | 🔴 -2.08% |
+| 2026-12-11 | [PG](picks/2026-12-11.md) | low | $173.73 | $172.78 | 🔴 -0.55% | -1.04% | 🟢 +0.50% |
+| 2026-12-10 | [AMGN](picks/2026-12-10.md) | medium | $481.92 | $466.91 | 🔴 -3.11% | -3.95% | 🟢 +0.83% |
+| 2026-12-08 | [LIN](picks/2026-12-08.md) | low | $517.40 | $487.91 | 🔴 -5.70% | -3.89% | 🔴 -1.81% |
+| 2026-12-04 | [UNP](picks/2026-12-04.md) | low | $302.24 | $275.75 | 🔴 -8.76% | -4.39% | 🔴 -4.38% |
+| 2026-12-03 | [KO](picks/2026-12-03.md) | low | $94.91 | $93.14 | 🔴 -1.86% | -5.49% | 🟢 +3.63% |
+| 2026-12-02 | [PSX](picks/2026-12-02.md) | medium | $250.83 | $234.98 | 🔴 -6.32% | -5.80% | 🔴 -0.51% |
+| 2026-12-01 | [EOG](picks/2026-12-01.md) | medium | $151.52 | $134.25 | 🔴 -11.40% | -5.02% | 🔴 -6.38% |
 
 _Showing the latest 10. Every pick file in `picks/` carries its own up-to-date performance._
 <!-- track-record:end -->
