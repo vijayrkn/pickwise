@@ -160,5 +160,14 @@
     "entry_price": 215.915,
     "benchmark_entry_price": 717.11,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "MA",
+    "company": "Mastercard Incorporated",
+    "conviction": "medium",
+    "entry_price": 658.075,
+    "benchmark_entry_price": 725.67,
+    "model": "claude-haiku-5-5"
   }
 ]
