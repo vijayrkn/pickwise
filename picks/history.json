@@ -178,5 +178,14 @@
     "entry_price": 50.18,
     "benchmark_entry_price": 731.48,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "CVX",
+    "company": "Chevron Corporation",
+    "conviction": "low",
+    "entry_price": 208.305,
+    "benchmark_entry_price": 727.495,
+    "model": "claude-haiku-5-5"
   }
 ]
