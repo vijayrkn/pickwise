@@ -187,5 +187,14 @@
     "entry_price": 208.305,
     "benchmark_entry_price": 727.495,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "TXN",
+    "company": "Texas Instruments Incorporated",
+    "conviction": "medium",
+    "entry_price": 291.19,
+    "benchmark_entry_price": 732.539,
+    "model": "claude-haiku-5-5"
   }
 ]

@@ -18,11 +18,11 @@
 ## Today's pick
 
 <!-- today:start -->
-### 2026-12-22: [CVX](picks/2026-12-22.md) · Chevron Corporation
+### 2026-12-23: [TXN](picks/2026-12-23.md) · Texas Instruments Incorporated
 
-> Chevron: cheap integrated oil major after an oil-price pullback, with mixed signals on near-term direction
+> TXN: a pulled-back analog chipmaker with earnings momentum and a cheaper forward multiple
 
-Conviction: 🟡 Low · Horizon: 1-3 months · [Full write-up →](picks/2026-12-22.md)
+Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-23.md)
 <!-- today:end -->
 
 ## Track record
@@ -30,20 +30,20 @@ Conviction: 🟡 Low · Horizon: 1-3 months · [Full write-up →](picks/2026-12
 Every pick is logged with its entry price and scored against the S&P 500 (SPY) over the same window. Every run re-prices all past picks at the latest close, here and in each pick's own file. Nothing gets deleted, so the misses stay on the record too.
 
 <!-- track-record:start -->
-**20 picks** · Hit rate **35%** · Beat S&P 500 **30%** · Avg return **-1.53%** · Avg alpha **-1.96%**
+**21 picks** · Hit rate **48%** · Beat S&P 500 **29%** · Avg return **-0.67%** · Avg alpha **-1.78%**
 
-| Picked | Ticker | Conviction | Entry price | Price on 2026-12-22 | Change since pick | S&P 500 same period | vs S&P 500 |
+| Picked | Ticker | Conviction | Entry price | Price on 2026-12-23 | Change since pick | S&P 500 same period | vs S&P 500 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-22 | [CVX](picks/2026-12-22.md) | low | $208.31 | $208.30 | 0.00% | -0.00% | 0.00% |
-| 2026-12-21 | [VZ](picks/2026-12-21.md) | low | $50.18 | $50.32 | 🟢 +0.28% | -0.54% | 🟢 +0.82% |
-| 2026-12-18 | [MA](picks/2026-12-18.md) | medium | $658.08 | $666.80 | 🟢 +1.33% | +0.25% | 🟢 +1.07% |
-| 2026-12-17 | [ANET](picks/2026-12-17.md) | medium | $215.91 | $225.60 | 🟢 +4.49% | +1.45% | 🟢 +3.04% |
-| 2026-12-16 | [CSCO](picks/2026-12-16.md) | medium | $120.15 | $129.53 | 🟢 +7.81% | +4.50% | 🟢 +3.30% |
-| 2026-12-15 | [DIS](picks/2026-12-15.md) | medium | $132.21 | $131.91 | 🔴 -0.23% | +4.31% | 🔴 -4.54% |
-| 2026-12-12 | [COST](picks/2026-12-12.md) | low | $1,048.88 | $1,043.70 | 🔴 -0.49% | +3.15% | 🔴 -3.64% |
-| 2026-12-11 | [PG](picks/2026-12-11.md) | low | $173.73 | $174.17 | 🟢 +0.25% | +3.41% | 🔴 -3.16% |
-| 2026-12-10 | [AMGN](picks/2026-12-10.md) | medium | $481.92 | $466.85 | 🔴 -3.13% | +0.38% | 🔴 -3.51% |
-| 2026-12-08 | [LIN](picks/2026-12-08.md) | low | $517.40 | $502.52 | 🔴 -2.88% | +0.43% | 🔴 -3.31% |
+| 2026-12-23 | [TXN](picks/2026-12-23.md) | medium | $291.19 | $291.19 | 0.00% | +0.00% | 0.00% |
+| 2026-12-22 | [CVX](picks/2026-12-22.md) | low | $208.31 | $208.71 | 🟢 +0.19% | +0.69% | 🔴 -0.50% |
+| 2026-12-21 | [VZ](picks/2026-12-21.md) | low | $50.18 | $50.80 | 🟢 +1.23% | +0.14% | 🟢 +1.09% |
+| 2026-12-18 | [MA](picks/2026-12-18.md) | medium | $658.08 | $673.66 | 🟢 +2.37% | +0.95% | 🟢 +1.42% |
+| 2026-12-17 | [ANET](picks/2026-12-17.md) | medium | $215.91 | $230.37 | 🟢 +6.69% | +2.15% | 🟢 +4.54% |
+| 2026-12-16 | [CSCO](picks/2026-12-16.md) | medium | $120.15 | $131.44 | 🟢 +9.40% | +5.23% | 🟢 +4.17% |
+| 2026-12-15 | [DIS](picks/2026-12-15.md) | medium | $132.21 | $134.85 | 🟢 +2.00% | +5.03% | 🔴 -3.04% |
+| 2026-12-12 | [COST](picks/2026-12-12.md) | low | $1,048.88 | $1,047.50 | 🔴 -0.13% | +3.86% | 🔴 -4.00% |
+| 2026-12-11 | [PG](picks/2026-12-11.md) | low | $173.73 | $175.21 | 🟢 +0.85% | +4.13% | 🔴 -3.28% |
+| 2026-12-10 | [AMGN](picks/2026-12-10.md) | medium | $481.92 | $473.84 | 🔴 -1.68% | +1.07% | 🔴 -2.75% |
 
 _Showing the latest 10. Every pick file in `picks/` carries its own up-to-date performance._
 <!-- track-record:end -->
