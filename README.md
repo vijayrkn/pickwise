@@ -18,11 +18,11 @@
 ## Today's pick
 
 <!-- today:start -->
-### 2026-12-23: [TXN](picks/2026-12-23.md) · Texas Instruments Incorporated
+### 2026-12-24: [ABBV](picks/2026-12-24.md) · AbbVie Inc.
 
-> TXN: a pulled-back analog chipmaker with earnings momentum and a cheaper forward multiple
+> AbbVie: a steadier, lower-beta trend holding up after a soft December
 
-Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-23.md)
+Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-24.md)
 <!-- today:end -->
 
 ## Track record
@@ -30,20 +30,20 @@ Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026
 Every pick is logged with its entry price and scored against the S&P 500 (SPY) over the same window. Every run re-prices all past picks at the latest close, here and in each pick's own file. Nothing gets deleted, so the misses stay on the record too.
 
 <!-- track-record:start -->
-**21 picks** · Hit rate **48%** · Beat S&P 500 **29%** · Avg return **-0.67%** · Avg alpha **-1.78%**
+**22 picks** · Hit rate **55%** · Beat S&P 500 **27%** · Avg return **+0.25%** · Avg alpha **-1.88%**
 
-| Picked | Ticker | Conviction | Entry price | Price on 2026-12-23 | Change since pick | S&P 500 same period | vs S&P 500 |
+| Picked | Ticker | Conviction | Entry price | Price on 2026-12-24 | Change since pick | S&P 500 same period | vs S&P 500 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-23 | [TXN](picks/2026-12-23.md) | medium | $291.19 | $291.19 | 0.00% | +0.00% | 0.00% |
-| 2026-12-22 | [CVX](picks/2026-12-22.md) | low | $208.31 | $208.71 | 🟢 +0.19% | +0.69% | 🔴 -0.50% |
-| 2026-12-21 | [VZ](picks/2026-12-21.md) | low | $50.18 | $50.80 | 🟢 +1.23% | +0.14% | 🟢 +1.09% |
-| 2026-12-18 | [MA](picks/2026-12-18.md) | medium | $658.08 | $673.66 | 🟢 +2.37% | +0.95% | 🟢 +1.42% |
-| 2026-12-17 | [ANET](picks/2026-12-17.md) | medium | $215.91 | $230.37 | 🟢 +6.69% | +2.15% | 🟢 +4.54% |
-| 2026-12-16 | [CSCO](picks/2026-12-16.md) | medium | $120.15 | $131.44 | 🟢 +9.40% | +5.23% | 🟢 +4.17% |
-| 2026-12-15 | [DIS](picks/2026-12-15.md) | medium | $132.21 | $134.85 | 🟢 +2.00% | +5.03% | 🔴 -3.04% |
-| 2026-12-12 | [COST](picks/2026-12-12.md) | low | $1,048.88 | $1,047.50 | 🔴 -0.13% | +3.86% | 🔴 -4.00% |
-| 2026-12-11 | [PG](picks/2026-12-11.md) | low | $173.73 | $175.21 | 🟢 +0.85% | +4.13% | 🔴 -3.28% |
-| 2026-12-10 | [AMGN](picks/2026-12-10.md) | medium | $481.92 | $473.84 | 🔴 -1.68% | +1.07% | 🔴 -2.75% |
+| 2026-12-24 | [ABBV](picks/2026-12-24.md) | medium | $292.62 | $292.62 | 0.00% | -0.00% | 0.00% |
+| 2026-12-23 | [TXN](picks/2026-12-23.md) | medium | $291.19 | $293.69 | 🟢 +0.86% | +1.05% | 🔴 -0.19% |
+| 2026-12-22 | [CVX](picks/2026-12-22.md) | low | $208.31 | $209.73 | 🟢 +0.68% | +1.75% | 🔴 -1.07% |
+| 2026-12-21 | [VZ](picks/2026-12-21.md) | low | $50.18 | $51.29 | 🟢 +2.21% | +1.20% | 🟢 +1.02% |
+| 2026-12-18 | [MA](picks/2026-12-18.md) | medium | $658.08 | $685.49 | 🟢 +4.17% | +2.01% | 🟢 +2.16% |
+| 2026-12-17 | [ANET](picks/2026-12-17.md) | medium | $215.91 | $234.54 | 🟢 +8.63% | +3.22% | 🟢 +5.40% |
+| 2026-12-16 | [CSCO](picks/2026-12-16.md) | medium | $120.15 | $133.23 | 🟢 +10.89% | +6.33% | 🟢 +4.55% |
+| 2026-12-15 | [DIS](picks/2026-12-15.md) | medium | $132.21 | $136.27 | 🟢 +3.07% | +6.14% | 🔴 -3.07% |
+| 2026-12-12 | [COST](picks/2026-12-12.md) | low | $1,048.88 | $1,051.81 | 🟢 +0.28% | +4.95% | 🔴 -4.67% |
+| 2026-12-11 | [PG](picks/2026-12-11.md) | low | $173.73 | $176.49 | 🟢 +1.59% | +5.22% | 🔴 -3.63% |
 
 _Showing the latest 10. Every pick file in `picks/` carries its own up-to-date performance._
 <!-- track-record:end -->
