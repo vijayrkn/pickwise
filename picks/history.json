@@ -205,5 +205,14 @@
     "entry_price": 292.62,
     "benchmark_entry_price": 740.23,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-25",
+    "ticker": "LMT",
+    "company": "Lockheed Martin Corporation",
+    "conviction": "medium",
+    "entry_price": 624.79,
+    "benchmark_entry_price": 740.23,
+    "model": "claude-haiku-5-5"
   }
 ]
