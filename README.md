@@ -18,11 +18,11 @@
 ## Today's pick
 
 <!-- today:start -->
-### 2026-12-25: [LMT](picks/2026-12-25.md) · Lockheed Martin Corporation
+### 2026-12-28: [V](picks/2026-12-28.md) · Visa Inc.
 
-> Lockheed Martin: Defense Momentum With a Lower Multiple Than a Year Ago
+> Visa: a high-quality payments compounder with momentum, but priced near its 52-week high
 
-Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-25.md)
+Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-28.md)
 <!-- today:end -->
 
 ## Track record
@@ -30,20 +30,20 @@ Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026
 Every pick is logged with its entry price and scored against the S&P 500 (SPY) over the same window. Every run re-prices all past picks at the latest close, here and in each pick's own file. Nothing gets deleted, so the misses stay on the record too.
 
 <!-- track-record:start -->
-**23 picks** · Hit rate **52%** · Beat S&P 500 **30%** · Avg return **+0.23%** · Avg alpha **-1.80%**
+**24 picks** · Hit rate **58%** · Beat S&P 500 **42%** · Avg return **+0.38%** · Avg alpha **-1.34%**
 
-| Picked | Ticker | Conviction | Entry price | Price on 2026-12-24 | Change since pick | S&P 500 same period | vs S&P 500 |
+| Picked | Ticker | Conviction | Entry price | Price on 2026-12-28 | Change since pick | S&P 500 same period | vs S&P 500 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-25 | [LMT](picks/2026-12-25.md) | medium | $624.79 | $624.79 | 0.00% | -0.00% | 0.00% |
-| 2026-12-24 | [ABBV](picks/2026-12-24.md) | medium | $292.62 | $292.62 | 0.00% | -0.00% | 0.00% |
-| 2026-12-23 | [TXN](picks/2026-12-23.md) | medium | $291.19 | $293.69 | 🟢 +0.86% | +1.05% | 🔴 -0.19% |
-| 2026-12-22 | [CVX](picks/2026-12-22.md) | low | $208.31 | $209.73 | 🟢 +0.68% | +1.75% | 🔴 -1.07% |
-| 2026-12-21 | [VZ](picks/2026-12-21.md) | low | $50.18 | $51.29 | 🟢 +2.21% | +1.20% | 🟢 +1.02% |
-| 2026-12-18 | [MA](picks/2026-12-18.md) | medium | $658.08 | $685.49 | 🟢 +4.17% | +2.01% | 🟢 +2.16% |
-| 2026-12-17 | [ANET](picks/2026-12-17.md) | medium | $215.91 | $234.54 | 🟢 +8.63% | +3.22% | 🟢 +5.40% |
-| 2026-12-16 | [CSCO](picks/2026-12-16.md) | medium | $120.15 | $133.23 | 🟢 +10.89% | +6.33% | 🟢 +4.55% |
-| 2026-12-15 | [DIS](picks/2026-12-15.md) | medium | $132.21 | $136.27 | 🟢 +3.07% | +6.14% | 🔴 -3.07% |
-| 2026-12-12 | [COST](picks/2026-12-12.md) | low | $1,048.88 | $1,051.81 | 🟢 +0.28% | +4.95% | 🔴 -4.67% |
+| 2026-12-28 | [V](picks/2026-12-28.md) | medium | $447.08 | $447.08 | 0.00% | +0.00% | 0.00% |
+| 2026-12-25 | [LMT](picks/2026-12-25.md) | medium | $624.79 | $623.61 | 🔴 -0.19% | -0.22% | 🟢 +0.03% |
+| 2026-12-24 | [ABBV](picks/2026-12-24.md) | medium | $292.62 | $293.21 | 🟢 +0.20% | -0.22% | 🟢 +0.42% |
+| 2026-12-23 | [TXN](picks/2026-12-23.md) | medium | $291.19 | $295.19 | 🟢 +1.37% | +0.82% | 🟢 +0.55% |
+| 2026-12-22 | [CVX](picks/2026-12-22.md) | low | $208.31 | $213.21 | 🟢 +2.35% | +1.52% | 🟢 +0.83% |
+| 2026-12-21 | [VZ](picks/2026-12-21.md) | low | $50.18 | $51.33 | 🟢 +2.29% | +0.97% | 🟢 +1.32% |
+| 2026-12-18 | [MA](picks/2026-12-18.md) | medium | $658.08 | $682.01 | 🟢 +3.64% | +1.78% | 🟢 +1.86% |
+| 2026-12-17 | [ANET](picks/2026-12-17.md) | medium | $215.91 | $234.69 | 🟢 +8.70% | +2.99% | 🟢 +5.70% |
+| 2026-12-16 | [CSCO](picks/2026-12-16.md) | medium | $120.15 | $132.20 | 🟢 +10.03% | +6.09% | 🟢 +3.93% |
+| 2026-12-15 | [DIS](picks/2026-12-15.md) | medium | $132.21 | $135.30 | 🟢 +2.34% | +5.90% | 🔴 -3.56% |
 
 _Showing the latest 10. Every pick file in `picks/` carries its own up-to-date performance._
 <!-- track-record:end -->
