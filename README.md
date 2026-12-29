@@ -18,11 +18,11 @@
 ## Today's pick
 
 <!-- today:start -->
-### 2026-12-28: [V](picks/2026-12-28.md) · Visa Inc.
+### 2026-12-29: [COP](picks/2026-12-29.md) · ConocoPhillips
 
-> Visa: a high-quality payments compounder with momentum, but priced near its 52-week high
+> ConocoPhillips: cash-generative energy name with a value entry after a 9% pullback from its high
 
-Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-28.md)
+Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-29.md)
 <!-- today:end -->
 
 ## Track record
@@ -30,20 +30,20 @@ Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026
 Every pick is logged with its entry price and scored against the S&P 500 (SPY) over the same window. Every run re-prices all past picks at the latest close, here and in each pick's own file. Nothing gets deleted, so the misses stay on the record too.
 
 <!-- track-record:start -->
-**24 picks** · Hit rate **58%** · Beat S&P 500 **42%** · Avg return **+0.38%** · Avg alpha **-1.34%**
+**25 picks** · Hit rate **64%** · Beat S&P 500 **44%** · Avg return **+0.86%** · Avg alpha **-0.51%**
 
-| Picked | Ticker | Conviction | Entry price | Price on 2026-12-28 | Change since pick | S&P 500 same period | vs S&P 500 |
+| Picked | Ticker | Conviction | Entry price | Price on 2026-12-29 | Change since pick | S&P 500 same period | vs S&P 500 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-28 | [V](picks/2026-12-28.md) | medium | $447.08 | $447.08 | 0.00% | +0.00% | 0.00% |
-| 2026-12-25 | [LMT](picks/2026-12-25.md) | medium | $624.79 | $623.61 | 🔴 -0.19% | -0.22% | 🟢 +0.03% |
-| 2026-12-24 | [ABBV](picks/2026-12-24.md) | medium | $292.62 | $293.21 | 🟢 +0.20% | -0.22% | 🟢 +0.42% |
-| 2026-12-23 | [TXN](picks/2026-12-23.md) | medium | $291.19 | $295.19 | 🟢 +1.37% | +0.82% | 🟢 +0.55% |
-| 2026-12-22 | [CVX](picks/2026-12-22.md) | low | $208.31 | $213.21 | 🟢 +2.35% | +1.52% | 🟢 +0.83% |
-| 2026-12-21 | [VZ](picks/2026-12-21.md) | low | $50.18 | $51.33 | 🟢 +2.29% | +0.97% | 🟢 +1.32% |
-| 2026-12-18 | [MA](picks/2026-12-18.md) | medium | $658.08 | $682.01 | 🟢 +3.64% | +1.78% | 🟢 +1.86% |
-| 2026-12-17 | [ANET](picks/2026-12-17.md) | medium | $215.91 | $234.69 | 🟢 +8.70% | +2.99% | 🟢 +5.70% |
-| 2026-12-16 | [CSCO](picks/2026-12-16.md) | medium | $120.15 | $132.20 | 🟢 +10.03% | +6.09% | 🟢 +3.93% |
-| 2026-12-15 | [DIS](picks/2026-12-15.md) | medium | $132.21 | $135.30 | 🟢 +2.34% | +5.90% | 🔴 -3.56% |
+| 2026-12-29 | [COP](picks/2026-12-29.md) | medium | $139.65 | $139.65 | 0.00% | +0.00% | 0.00% |
+| 2026-12-28 | [V](picks/2026-12-28.md) | medium | $447.08 | $447.10 | 0.00% | -0.28% | 🟢 +0.28% |
+| 2026-12-25 | [LMT](picks/2026-12-25.md) | medium | $624.79 | $627.59 | 🟢 +0.45% | -0.50% | 🟢 +0.95% |
+| 2026-12-24 | [ABBV](picks/2026-12-24.md) | medium | $292.62 | $295.23 | 🟢 +0.89% | -0.50% | 🟢 +1.39% |
+| 2026-12-23 | [TXN](picks/2026-12-23.md) | medium | $291.19 | $291.69 | 🟢 +0.17% | +0.54% | 🔴 -0.37% |
+| 2026-12-22 | [CVX](picks/2026-12-22.md) | low | $208.31 | $215.14 | 🟢 +3.28% | +1.24% | 🟢 +2.04% |
+| 2026-12-21 | [VZ](picks/2026-12-21.md) | low | $50.18 | $51.48 | 🟢 +2.59% | +0.69% | 🟢 +1.90% |
+| 2026-12-18 | [MA](picks/2026-12-18.md) | medium | $658.08 | $684.53 | 🟢 +4.02% | +1.50% | 🟢 +2.52% |
+| 2026-12-17 | [ANET](picks/2026-12-17.md) | medium | $215.91 | $234.18 | 🟢 +8.46% | +2.71% | 🟢 +5.75% |
+| 2026-12-16 | [CSCO](picks/2026-12-16.md) | medium | $120.15 | $135.22 | 🟢 +12.54% | +5.80% | 🟢 +6.74% |
 
 _Showing the latest 10. Every pick file in `picks/` carries its own up-to-date performance._
 <!-- track-record:end -->

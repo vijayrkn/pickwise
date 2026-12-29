@@ -223,5 +223,14 @@
     "entry_price": 447.08,
     "benchmark_entry_price": 738.58,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "COP",
+    "company": "ConocoPhillips",
+    "conviction": "medium",
+    "entry_price": 139.645,
+    "benchmark_entry_price": 736.52,
+    "model": "claude-haiku-5-5"
   }
 ]
