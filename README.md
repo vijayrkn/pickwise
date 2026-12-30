@@ -18,11 +18,11 @@
 ## Today's pick
 
 <!-- today:start -->
-### 2026-12-29: [COP](picks/2026-12-29.md) · ConocoPhillips
+### 2026-12-30: [LLY](picks/2026-12-30.md) · Eli Lilly and Company
 
-> ConocoPhillips: cash-generative energy name with a value entry after a 9% pullback from its high
+> Eli Lilly: strong growth and a pullback that has reset the multiple
 
-Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-29.md)
+Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026-12-30.md)
 <!-- today:end -->
 
 ## Track record
@@ -30,20 +30,20 @@ Conviction: 🟠 Medium · Horizon: 1-3 months · [Full write-up →](picks/2026
 Every pick is logged with its entry price and scored against the S&P 500 (SPY) over the same window. Every run re-prices all past picks at the latest close, here and in each pick's own file. Nothing gets deleted, so the misses stay on the record too.
 
 <!-- track-record:start -->
-**25 picks** · Hit rate **64%** · Beat S&P 500 **44%** · Avg return **+0.86%** · Avg alpha **-0.51%**
+**26 picks** · Hit rate **46%** · Beat S&P 500 **50%** · Avg return **+0.16%** · Avg alpha **-0.20%**
 
-| Picked | Ticker | Conviction | Entry price | Price on 2026-12-29 | Change since pick | S&P 500 same period | vs S&P 500 |
+| Picked | Ticker | Conviction | Entry price | Price on 2026-12-30 | Change since pick | S&P 500 same period | vs S&P 500 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-29 | [COP](picks/2026-12-29.md) | medium | $139.65 | $139.65 | 0.00% | +0.00% | 0.00% |
-| 2026-12-28 | [V](picks/2026-12-28.md) | medium | $447.08 | $447.10 | 0.00% | -0.28% | 🟢 +0.28% |
-| 2026-12-25 | [LMT](picks/2026-12-25.md) | medium | $624.79 | $627.59 | 🟢 +0.45% | -0.50% | 🟢 +0.95% |
-| 2026-12-24 | [ABBV](picks/2026-12-24.md) | medium | $292.62 | $295.23 | 🟢 +0.89% | -0.50% | 🟢 +1.39% |
-| 2026-12-23 | [TXN](picks/2026-12-23.md) | medium | $291.19 | $291.69 | 🟢 +0.17% | +0.54% | 🔴 -0.37% |
-| 2026-12-22 | [CVX](picks/2026-12-22.md) | low | $208.31 | $215.14 | 🟢 +3.28% | +1.24% | 🟢 +2.04% |
-| 2026-12-21 | [VZ](picks/2026-12-21.md) | low | $50.18 | $51.48 | 🟢 +2.59% | +0.69% | 🟢 +1.90% |
-| 2026-12-18 | [MA](picks/2026-12-18.md) | medium | $658.08 | $684.53 | 🟢 +4.02% | +1.50% | 🟢 +2.52% |
-| 2026-12-17 | [ANET](picks/2026-12-17.md) | medium | $215.91 | $234.18 | 🟢 +8.46% | +2.71% | 🟢 +5.75% |
-| 2026-12-16 | [CSCO](picks/2026-12-16.md) | medium | $120.15 | $135.22 | 🟢 +12.54% | +5.80% | 🟢 +6.74% |
+| 2026-12-30 | [LLY](picks/2026-12-30.md) | medium | $1,339.25 | $1,339.25 | 0.00% | -0.00% | 0.00% |
+| 2026-12-29 | [COP](picks/2026-12-29.md) | medium | $139.65 | $138.39 | 🔴 -0.90% | -0.94% | 🟢 +0.04% |
+| 2026-12-28 | [V](picks/2026-12-28.md) | medium | $447.08 | $443.11 | 🔴 -0.89% | -1.21% | 🟢 +0.33% |
+| 2026-12-25 | [LMT](picks/2026-12-25.md) | medium | $624.79 | $634.31 | 🟢 +1.52% | -1.43% | 🟢 +2.96% |
+| 2026-12-24 | [ABBV](picks/2026-12-24.md) | medium | $292.62 | $291.99 | 🔴 -0.22% | -1.43% | 🟢 +1.22% |
+| 2026-12-23 | [TXN](picks/2026-12-23.md) | medium | $291.19 | $287.08 | 🔴 -1.41% | -0.40% | 🔴 -1.01% |
+| 2026-12-22 | [CVX](picks/2026-12-22.md) | low | $208.31 | $213.12 | 🟢 +2.31% | +0.29% | 🟢 +2.02% |
+| 2026-12-21 | [VZ](picks/2026-12-21.md) | low | $50.18 | $51.23 | 🟢 +2.09% | -0.26% | 🟢 +2.35% |
+| 2026-12-18 | [MA](picks/2026-12-18.md) | medium | $658.08 | $676.52 | 🟢 +2.80% | +0.54% | 🟢 +2.26% |
+| 2026-12-17 | [ANET](picks/2026-12-17.md) | medium | $215.91 | $233.24 | 🟢 +8.02% | +1.74% | 🟢 +6.28% |
 
 _Showing the latest 10. Every pick file in `picks/` carries its own up-to-date performance._
 <!-- track-record:end -->

@@ -232,5 +232,14 @@
     "entry_price": 139.645,
     "benchmark_entry_price": 736.52,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "LLY",
+    "company": "Eli Lilly and Company",
+    "conviction": "medium",
+    "entry_price": 1339.25,
+    "benchmark_entry_price": 729.61,
+    "model": "claude-haiku-5-5"
   }
 ]
