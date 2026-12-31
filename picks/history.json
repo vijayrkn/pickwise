@@ -241,5 +241,14 @@
     "entry_price": 1339.25,
     "benchmark_entry_price": 729.61,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "EOG",
+    "company": "EOG Resources, Inc.",
+    "conviction": "medium",
+    "entry_price": 149.43,
+    "benchmark_entry_price": 723.23,
+    "model": "claude-haiku-5-5"
   }
 ]
