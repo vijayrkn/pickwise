@@ -250,5 +250,14 @@
     "entry_price": 149.43,
     "benchmark_entry_price": 723.23,
     "model": "claude-haiku-5-5"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "PSX",
+    "company": "Phillips 66",
+    "conviction": "medium",
+    "entry_price": 260.28,
+    "benchmark_entry_price": 723.41,
+    "model": "claude-haiku-5-5"
   }
 ]
